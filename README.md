@@ -387,3 +387,36 @@ python3 /home/mfj/biaoding/handeye_calibrate.py \
 3. 先采 5 组样本手工检查数据格式是否正确
 
 等这三步没问题，再一次性采满正式数据。
+
+## 13. 标定板制作
+
+我已经把标定板生成脚本放在：
+
+`generate_charuco_board.py`
+
+默认会生成一套适合你当前场景的 A4 `ChArUco` 标定板：
+
+1. `boards/charuco_a4_5x7_30mm.png`
+2. `boards/charuco_a4_5x7_30mm.pdf`
+3. `boards/charuco_a4_5x7_30mm.json`
+
+生成命令：
+
+```bash
+python3 /home/mfj/biaoding/generate_charuco_board.py
+```
+
+默认参数：
+
+1. 棋盘格 `5 x 7`
+2. 方格边长 `30 mm`
+3. ArUco 码边长 `22 mm`
+4. 字典 `DICT_5X5_100`
+5. 纸张 `A4`
+
+打印时注意：
+
+1. 一定要选择 `100%` 比例打印
+2. 不要选“适应页面”
+3. 打印后用尺子测一个方格，确认是 `30 mm`
+4. 最好把纸贴到硬板上，避免卷曲
