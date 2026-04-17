@@ -1,0 +1,38 @@
+{
+  "description": "Fill this file with real calibration samples before running handeye_calibrate.py. Units: meters. Quaternion order: xyzw.",
+  "samples": [
+    {
+      "name": "pose_001",
+      "gripper_wrt_base": {
+        "translation": [0.450, 0.020, 0.310],
+        "quaternion_xyzw": [0.000000, 0.000000, 0.000000, 1.000000]
+      },
+      "target_wrt_camera": {
+        "translation": [0.030, -0.080, 0.620],
+        "quaternion_xyzw": [0.120000, -0.030000, 0.700000, 0.703000]
+      }
+    },
+    {
+      "name": "pose_002",
+      "gripper_wrt_base": {
+        "translation": [0.410, -0.080, 0.360],
+        "quaternion_xyzw": [0.020000, 0.100000, -0.040000, 0.994000]
+      },
+      "target_wrt_camera": {
+        "translation": [-0.020, -0.050, 0.560],
+        "quaternion_xyzw": [0.080000, 0.020000, 0.680000, 0.729000]
+      }
+    },
+    {
+      "name": "pose_003",
+      "gripper_wrt_base": {
+        "translation": [0.520, 0.050, 0.280],
+        "quaternion_xyzw": [-0.060000, 0.070000, 0.020000, 0.995000]
+      },
+      "target_wrt_camera": {
+        "translation": [0.060, 0.010, 0.700],
+        "quaternion_xyzw": [-0.040000, 0.120000, 0.660000, 0.741000]
+      }
+    }
+  ]
+}
